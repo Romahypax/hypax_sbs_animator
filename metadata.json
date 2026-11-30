@@ -1,0 +1,6 @@
+{
+  "name": "Hypax_SBS_Animator",
+  "description": "Hypax_SBS_Animator — покадровая рисовалка для зацикленных GIF-анимаций и секвенций кадров.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

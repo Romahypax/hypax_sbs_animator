@@ -89,11 +89,8 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "url": "manifest.webmanifest",
     "revision": "57238c80f96d90ef96e6f91803316bda"
   }, {
-    "url": "logo.svg",
-    "revision": "175a7a889c7995d67abae22973631ff2"
-  }, {
     "url": "index.html",
-    "revision": "b14fe1eaf17962cbfcb5c2c496b6f74e"
+    "revision": "0266a18b37791ea8b962a7d3b08ef309"
   }, {
     "url": "apple-touch-icon.png",
     "revision": "0bd96d0d3c14c21550ce24ab4aeb0cd5"
@@ -101,10 +98,10 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "url": "assets/workbox-window.prod.es5-Bd17z0YL.js",
     "revision": null
   }, {
-    "url": "assets/virtual_pwa-register-BsFKX3OY.js",
+    "url": "assets/virtual_pwa-register-BxZ6fpf_.js",
     "revision": null
   }, {
-    "url": "assets/sequenceExporter-CUNc4GRK.js",
+    "url": "assets/sequenceExporter-B4GzlC0L.js",
     "revision": null
   }, {
     "url": "assets/kalam-latin-700-normal-D2H-9ISU-D2H-9ISU.woff2",
@@ -113,19 +110,22 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "url": "assets/kalam-latin-700-normal-7TSuSrjP-7TSuSrjP.woff",
     "revision": null
   }, {
-    "url": "assets/index-GOZ_v7uv.js",
+    "url": "assets/index-FaNqoSh1.js",
     "revision": null
   }, {
-    "url": "assets/index-DmsEZmRl.css",
+    "url": "assets/index-Cqu4eXK3.css",
     "revision": null
   }, {
-    "url": "assets/gifExporter-YfvaK91V.js",
+    "url": "assets/gifExporter-BGi7mnDB.js",
     "revision": null
   }, {
     "url": "assets/download-OVjEGVk1.js",
     "revision": null
   }, {
-    "url": "assets/LogoMenuModal-DPrfwuMP.js",
+    "url": "assets/ThemeMenuModal-D3FZirIu.js",
+    "revision": null
+  }, {
+    "url": "assets/LogoMenuModal-DYQHOU5k.js",
     "revision": null
   }, {
     "url": "pwa-192x192.png",

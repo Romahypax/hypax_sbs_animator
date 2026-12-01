@@ -78,30 +78,33 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
    */
   workbox.precacheAndRoute([{
     "url": "pwa-maskable-512x512.png",
-    "revision": "6009569fb9cfee4f6aa20192e6e084dc"
+    "revision": "eeb1344b53fb5c678ced62c325a8f6b1"
   }, {
     "url": "pwa-512x512.png",
-    "revision": "a0ce9301d4a2d8b9eac9fc8e5f78087d"
+    "revision": "c6d8218df8d23ef7e6f4bed66fb4ec4a"
   }, {
     "url": "pwa-192x192.png",
-    "revision": "16d6427092ecfbe86a3d9c34c67fbfca"
+    "revision": "d1eedd4b634d817135c1d13363b44a94"
   }, {
     "url": "manifest.webmanifest",
     "revision": "57238c80f96d90ef96e6f91803316bda"
   }, {
     "url": "index.html",
-    "revision": "5a7c38c1f821bb23f45f59a917919cec"
+    "revision": "0c4ce01ea7da877e2bb4eeffd0727e8d"
   }, {
     "url": "apple-touch-icon.png",
-    "revision": "0bd96d0d3c14c21550ce24ab4aeb0cd5"
+    "revision": "779df8c0a56003d0cc156cf6a50536cf"
   }, {
     "url": "assets/workbox-window.prod.es5-Bd17z0YL.js",
     "revision": null
   }, {
-    "url": "assets/virtual_pwa-register-ZNUk7M6x.js",
+    "url": "assets/virtual_pwa-register-CvMYEsCQ.js",
     "revision": null
   }, {
-    "url": "assets/sequenceExporter-C-eQbvET.js",
+    "url": "assets/sliders-horizontal-ClmZdpdC.js",
+    "revision": null
+  }, {
+    "url": "assets/sequenceExporter-DzAWDR7Z.js",
     "revision": null
   }, {
     "url": "assets/kalam-latin-700-normal-D2H-9ISU-D2H-9ISU.woff2",
@@ -110,32 +113,41 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "url": "assets/kalam-latin-700-normal-7TSuSrjP-7TSuSrjP.woff",
     "revision": null
   }, {
-    "url": "assets/index-BVWyRmCW.js",
+    "url": "assets/index-aM8bQ8hN.css",
     "revision": null
   }, {
-    "url": "assets/index-7raw07vN.css",
+    "url": "assets/index-DVQLxHcO.js",
     "revision": null
   }, {
-    "url": "assets/gifExporter-BGi7mnDB.js",
+    "url": "assets/gifExporter-21cVd169.js",
     "revision": null
   }, {
     "url": "assets/download-OVjEGVk1.js",
     "revision": null
   }, {
-    "url": "assets/ThemeMenuModal-Bp5sLHML.js",
+    "url": "assets/arrow-left-BMtYcoJy.js",
     "revision": null
   }, {
-    "url": "assets/LogoMenuModal-chKLB0ca.js",
+    "url": "assets/ThemeMenuModal-2f7IzFI-.js",
+    "revision": null
+  }, {
+    "url": "assets/SupportMenuModal-Bhx-7mxZ.js",
+    "revision": null
+  }, {
+    "url": "assets/LogoMenuModal-eFAS8mwj.js",
+    "revision": null
+  }, {
+    "url": "assets/AdvancedSettingsModal-CmQux66S.js",
     "revision": null
   }, {
     "url": "pwa-192x192.png",
-    "revision": "16d6427092ecfbe86a3d9c34c67fbfca"
+    "revision": "d1eedd4b634d817135c1d13363b44a94"
   }, {
     "url": "pwa-512x512.png",
-    "revision": "a0ce9301d4a2d8b9eac9fc8e5f78087d"
+    "revision": "c6d8218df8d23ef7e6f4bed66fb4ec4a"
   }, {
     "url": "pwa-maskable-512x512.png",
-    "revision": "6009569fb9cfee4f6aa20192e6e084dc"
+    "revision": "eeb1344b53fb5c678ced62c325a8f6b1"
   }, {
     "url": "manifest.webmanifest",
     "revision": "57238c80f96d90ef96e6f91803316bda"

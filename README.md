@@ -44,6 +44,21 @@
 <img src="2.png" width="800">
 </p>
 
+<div align="center">
+  <table width="800">
+    <tr>
+      <td align="center">
+        Набор тем и полная кастомизация, а также коды тем и эффекты ↴
+      </td>
+    </tr>
+  </table>
+</div>
+
+<p align="center">
+<img src="3.png" width="800">
+</p>
+
+
 ## Возможности
 
 **Рисование**

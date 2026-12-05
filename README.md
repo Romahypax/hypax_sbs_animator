@@ -30,6 +30,19 @@
 <img src="1.png" width="800">
 </p>
 
+<div align="center">
+  <table width="800">
+    <tr>
+      <td align="center">
+        Экспорт в гиф с фоном или без, а также сиквенция пнг ↴
+      </td>
+    </tr>
+  </table>
+</div>
+
+<p align="center">
+<img src="2.png" width="800">
+</p>
 
 ## Возможности
 

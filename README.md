@@ -2,10 +2,13 @@
 
 Лёгкая рисовалка покадровых анимации в браузере. Создание рисунков, GIF-анимаций и последовательностей PNG-кадров. Поддержка ПК, планшетов и смартфонов, включая автономную работу без интернета.
 
-[Нажми чтобы запустить онлайн](https://romahypax.github.io/hypax_sbs_animator/)
+<p align="center">
+  <a href="https://romahypax.github.io/hypax_sbs_animator/">Нажми чтобы запустить онлайн</a>
+</p>
+
 
 <p align="center">
-<img src="Hypax_SBS_Animator_v1.png" width="800">
+<img src="0.png" width="800">
 </p>
 # Hypax_SBS_Animator
 

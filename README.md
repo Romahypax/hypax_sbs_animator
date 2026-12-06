@@ -40,6 +40,10 @@
       <td><code>Ctrl + Shift + Z</code> / <code>Ctrl + Y</code> / <code>Ctrl + U</code></td>
       <td>Повторить</td>
     </tr>
+     <tr>
+      <td><code>Двойной тап по кадру на таймлайне</code> 
+      <td>Продлить кадр на +1 </td>
+    </tr>
     <tr>
       <td><code>[</code> / <code>]</code></td>
       <td>Изменить размер кисти</td>
